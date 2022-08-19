@@ -1,4 +1,5 @@
-https://qiita.com/iiishokoiii/items/3037d6d01248502aee68
+- https://qiita.com/iiishokoiii/items/3037d6d01248502aee68
+- https://cly7796.net/blog/javascript/manipulate-the-video-in-javascript/
 
 # 作例
 ``` html
